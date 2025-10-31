@@ -1,0 +1,78 @@
+{
+ "_liked_by": "[\"krijalkoju0@gmail.com\",\"Administrator\"]",
+ "actions": [],
+ "autoname": "autoincrement",
+ "creation": "2025-10-10 12:35:52.833328",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "vendor_management_section",
+  "name1",
+  "address",
+  "number",
+  "gender",
+  "type_of_goods"
+ ],
+ "fields": [
+  {
+   "fieldname": "vendor_management_section",
+   "fieldtype": "Section Break",
+   "label": "Vendor management"
+  },
+  {
+   "fieldname": "name1",
+   "fieldtype": "Data",
+   "label": "Name"
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Data",
+   "label": "Address"
+  },
+  {
+   "fieldname": "number",
+   "fieldtype": "Data",
+   "label": "Number"
+  },
+  {
+   "fieldname": "gender",
+   "fieldtype": "Link",
+   "label": "Gender",
+   "options": "Gender"
+  },
+  {
+   "fieldname": "type_of_goods",
+   "fieldtype": "Select",
+   "label": "Type of Goods",
+   "options": "Cloths\nElectronics\nMotor Parts\nPharmaceuticals"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-10-10 13:16:28.662508",
+ "modified_by": "Administrator",
+ "module": "Vendor Management",
+ "name": "Vendor",
+ "naming_rule": "Autoincrement",
+ "owner": "krijalkoju0@gmail.com",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

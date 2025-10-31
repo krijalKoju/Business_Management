@@ -1,0 +1,83 @@
+{
+ "_liked_by": "[\"krijalkoju0@gmail.com\"]",
+ "actions": [],
+ "autoname": "autoincrement",
+ "creation": "2025-10-10 12:38:12.626294",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "orders_section",
+  "vendor_name",
+  "pending_pickups",
+  "cancelled_orders",
+  "high_value_orders",
+  "delayed_orders",
+  "completed_orders"
+ ],
+ "fields": [
+  {
+   "fieldname": "orders_section",
+   "fieldtype": "Section Break",
+   "label": "Orders"
+  },
+  {
+   "fieldname": "vendor_name",
+   "fieldtype": "Link",
+   "label": "Vendor Name",
+   "options": "Vendor"
+  },
+  {
+   "fieldname": "pending_pickups",
+   "fieldtype": "Data",
+   "label": "Pending Pickups"
+  },
+  {
+   "fieldname": "cancelled_orders",
+   "fieldtype": "Data",
+   "label": "Cancelled Orders"
+  },
+  {
+   "fieldname": "high_value_orders",
+   "fieldtype": "Data",
+   "label": "High Value Orders"
+  },
+  {
+   "fieldname": "delayed_orders",
+   "fieldtype": "Data",
+   "label": "Delayed Orders"
+  },
+  {
+   "fieldname": "completed_orders",
+   "fieldtype": "Data",
+   "label": "Completed Orders"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-10-10 13:10:23.899692",
+ "modified_by": "Administrator",
+ "module": "Vendor Management",
+ "name": "Orders",
+ "naming_rule": "Autoincrement",
+ "owner": "krijalkoju0@gmail.com",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
